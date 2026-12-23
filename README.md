@@ -1,11 +1,3 @@
-<!--
-Halo Jaki!
-Ini adalah versi baru dari README Anda, dirancang agar terlihat bersih, profesional, dan menarik.
-Jangan ragu untuk mengubah tautan, teks, dan gambar sesuai keinginan Anda.
-Anda perlu memperbarui tautan untuk sosial media dan memastikan nama pengguna (username) untuk statistik GitHub sudah benar.
--->
-
-
 ![Header](img/github-header-image.png)
 
 ---
@@ -15,51 +7,54 @@ Anda perlu memperbarui tautan untuk sosial media dan memastikan nama pengguna (u
 </a> &nbsp;
 <a href="https://www.instagram.com/furzinta/" target="_blank">
 <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo" />
-</a> &nbsp;
-<a href="mailto:gantidenganemailanda@gmail.com" target="_blank"> <!-- Ganti dengan email Anda -->
-<img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-</a> &nbsp;
-<a href="https://www.google.com/search?q=https://discord.com/users/ID_DISCORD_ANDA" target="_blank"> <!-- Ganti dengan ID Discord Anda -->
-<img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo" />
 </a>
 </p>
 
-------
-
-</div>
-
-👨‍💻 Tentang Saya
-Saya mahasiswa Teknik Informatika yang suka banget sama dunia teknologi. Rasanya seru aja gitu bisa bikin sesuatu dari nol, mecahin masalah, dan pastinya, belajar hal-hal baru!
-
-🌱 Lagi asyik-asyiknya belajar soal Cybersecurity dan DevOps.
-
-🔭 Lagi coba-coba bikin beberapa proyek pribadi buat nambah skill.
-
 ---
 
-🛠️ Bahasa & Alat
+## 👨‍💻 Tentang Saya
+
+Saya Jaki, mahasiswa Teknik Informatika Universitas Muhammadiyah Malang yang suka bikin sesuatu dari nol, mecahin masalah, dan belajar hal baru.
+
+🔭 Fokus saya sekarang: **IoT & Wireless Sensor Network** — tugas akhir saya menganalisis efisiensi energi dan pola transmisi protokol **APTEEN berbasis LoRa** untuk monitoring kekeruhan air tambak ikan (ESP32 + LoRa 915 MHz + sensor kekeruhan).
+
+🌱 Lagi belajar juga soal **Odoo** (modul custom), **cybersecurity / bug bounty**, dan **homelab Linux**.
+
+## 🚀 Proyek Pilihan
+
+- **[apteen](https://github.com/Jackynur/apteen)** — firmware APTEEN-LoRa monitoring kekeruhan air tambak: baseline periodik (`periodik1/`) dan APTEEN berbasis threshold (`apteen-probalistik/`), masing-masing gateway/sink + Node 1 + Node 2.
+- **[IOT-TAMBAK-GURAME](https://github.com/Jackynur/IOT-TAMBAK-GURAME)** — node APTEEN untuk tambak gurame.
+
+## 🛠️ Bahasa & Alat
+
 <p align="center">
-<!-- Baris 1: Bahasa & Web -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" title="Python"/>
+<img width="12" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="c++ logo" title="C++"/>
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" title="HTML5"/>
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo" title="CSS3"/>
 <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="bash logo"  />
-  <img width="15" />
-<br><br>
-<!-- Baris 2: DevOps & Tools -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo" title="Bash"/>
+<img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo" title="Linux"/>
 <img width="12" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-</div>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" title="Git"/>
+<img width="12" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" title="VS Code"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/ESP32-IoT-E7352C?style=for-the-badge" alt="ESP32" />
+<img src="https://img.shields.io/badge/LoRa-915_MHz-1B7A6E?style=for-the-badge" alt="LoRa 915 MHz" />
+<img src="https://img.shields.io/badge/Odoo-Custom_Modules-714B67?style=for-the-badge" alt="Odoo" />
+</p>
 
 ---
 
-📊 Statistik GitHub Saya
+## 📊 Statistik GitHub Saya
+
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Jackynur&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
 </div>
@@ -75,7 +70,8 @@ Saya mahasiswa Teknik Informatika yang suka banget sama dunia teknologi. Rasanya
 
 ---
 
-🎧 Sedang Mendengarkan di Spotify
+## 🎧 Sedang Mendengarkan di Spotify
+
 <div align="center">
 <img src="https://spotify-recently-played-readme.vercel.app/api?user=253pi8s8ae2jua58hwzcabi70" alt="Spotify Recently Played" />
 </div>
